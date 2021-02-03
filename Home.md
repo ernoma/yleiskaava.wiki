@@ -6,4 +6,4 @@ Jos olet työskennellyt viimeksi esimerkiksi kantakaupungin vaiheyleiskaavan QGI
 Tässä tapauksessa klikkaa Asetukset-painiketta ja valitse "Kehitettävä tietokantayhteys"-kohtaan oikea tietokanta, jolloin saat QGIS:ssä ilmoituksen "Tietokantaan yhdistäminen onnistui ja se vastaa QGIS-työtilaa:
 ![Asetukset-dialogi ja tietokantayhteys oikein](https://kartat.tampere.fi/www/arkisto/doc/yleiskaava/yleiskaava_tyotila/yhteys_ok.png)
 
-Voit nyt painaa dialogissa OK-painiketta (myös asetukset painikkeelle on tullut aavistuksen vihertävä väri) ja alkaa työskentelemään QGIS-työtilassa.
+Voit nyt painaa dialogissa Sulje-painiketta (myös asetukset painikkeelle on tullut aavistuksen vihertävä väri) ja alkaa työskentelemään QGIS-työtilassa.
